@@ -1,12 +1,15 @@
 // ==UserScript==
-// @name        MuseAvaterCustomizer.user.js
-// @namespace   Violentmonkey Scripts
+// @name        MuseAvatarCustomizer.user.js
+// @namespace   https://github.com/beckorz/Userscripts
 // @match       *://muse.ai/*
+// @author      beckorz
 // @grant       none
 // @version     1.0
 // @description アバターのリサイズに合わせ、ラベルを左側に動的追従させます
-// @downloadURL https://raw.githubusercontent.com/beckroz/Userscripts/main/MuseAvaterCustomizer.user.js
-// @updateURL   https://raw.githubusercontent.com/beckroz/Userscripts/main/MuseAvaterCustomizer.user.js
+// @license     MIT
+// @homepageURL https://github.com/beckorz/Userscripts
+// @downloadURL https://raw.githubusercontent.com/beckorz/Userscripts/main/MuseAvatarCustomizer.user.js
+// @updateURL   https://raw.githubusercontent.com/beckorz/Userscripts/main/MuseAvatarCustomizer.user.js
 // ==/UserScript==
 
 (function() {
